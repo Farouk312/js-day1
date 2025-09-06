@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>project3</title>
+</head>
+<body>
+    <img id="myImage" src=images.jpg width="200">
+    <button onclick="changeImage()">change</button>
+
+    <script>
+        let images = ["images.jpg", "images (1).jpg", "image3.png"];
+
+        function changeImage() {
+            let imageIndex = Math.floor(Math.random() * images.length);
+            document.getElementById("myImage").src = images[imageIndex];
+        }
+    </script>
+</body>
+</html>

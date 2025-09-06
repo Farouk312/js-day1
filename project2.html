@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Project2</title>
+</head>
+<body>
+    <div id="box" style="width:100px; height:100px; background-color:blue;"></div>
+    <button onclick="changeColor()">change</button>
+
+    <script>
+        let colors = ["red", "blue", "green", "yellow", "purple"];
+
+        function changeColor() {
+            let colorIndex = Math.floor(Math.random() * colors.length);
+            let color = colors[colorIndex];
+            document.getElementById("box").style.backgroundColor = color;
+        }
+    </script>
+</body>
+</html> 

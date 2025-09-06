@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>project1</title>
+</head>
+<body>
+    <button onclick="addItem()">Add</button>
+    <button onclick="clearList()">Clear</button>
+    <ul id="list"></ul>
+    <input type="text" name="" id="text" placeholder="Enter item">
+    
+    <script>
+        function addItem(){
+            inputValue = document.getElementById("text").value;
+            if(inputValue === ""){
+                alert("Please enter an item");
+            } else {
+                let li = document.createElement("li");
+                li.innerHTML = inputValue;
+                document.getElementById("list").appendChild(li);
+                document.getElementById("text").value = "";
+            }
+        }
+        function clearList(){
+            document.getElementById("list").innerHTML = "";
+        }
+    </script>
+</body>
+</html>
